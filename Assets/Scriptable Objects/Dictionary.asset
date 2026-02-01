@@ -151,6 +151,12 @@ MonoBehaviour:
     eng: Dear Diary, today my boss teased me, that old fart who doesn't know his
       age probably already smells of earth too
     jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u4E0A\u53F8\u306B\u304B\u3089\u304B\u308F\u308C\u305F\u3002\u81EA\u5206\u306E\u5E74\u9F62\u3082\u77E5\u3089\u306A\u3044\u3042\u306E\u8001\u4EBA\u306F\u3001\u3082\u3046\u571F\u306E\u5302\u3044\u304C\u3059\u308B\u3093\u3060\u308D\u3046\u306A"
+  - key: DS5
+    id: Dear Diary, hari ini atasan aku godain aku, aduh gimana nih aku jadi risih,
+      takut, aku harus ngapain?
+    eng: Dear Diary, today my boss teased me, oh my, what should I do? I feel uncomfortable
+      and scared. What should I do?
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u4E0A\u53F8\u306B\u304B\u3089\u304B\u308F\u308C\u3061\u3083\u3063\u305F\u306E\u3002\u3042\u3089\u3001\u3069\u3046\u3057\u3088\u3046\uFF1F\u6C17\u6301\u3061\u60AA\u3044\u3057\u3001\u6016\u3044\u3002\u3069\u3046\u3057\u305F\u3089\u3044\u3044\u306E\uFF1F"
   - key: DC6
     id: Dear Diary, hari ini aku bertemu sama pelanggan yang nyebelin, lucu deh rasanya
       kalua lihat orang yang songong gitu haha
@@ -163,6 +169,12 @@ MonoBehaviour:
     eng: Dear Diary, today I met an annoying customer, well I got angry back, he's
       so arrogant, just being a customer.
     jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u8FF7\u60D1\u306A\u5BA2\u306B\u51FA\u4F1A\u3063\u305F\u3002\u5F7C\u306F\u305F\u3060\u306E\u5BA2\u306A\u306E\u306B\u3001\u3068\u3066\u3082\u50B2\u6162\u306A\u306E\u3067\u3001\u79C1\u3082\u6012\u308A\u8FD4\u3057\u305F\u3002"
+  - key: DS6
+    id: Dear Diary, hari ini aku bertemu sama pelanggan yang nyebelin, mau gimana
+      lagi ya namanya pelanggan adalah raja ya kita cumin bisa minta maaf
+    eng: Dear Diary, today I met an annoying customer, what can I do, the customer
+      is king, so we can only apologize
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u8FF7\u60D1\u306A\u9867\u5BA2\u306B\u4F1A\u3063\u305F\u3001\u79C1\u306F\u4F55\u304C\u3067\u304D\u308B\u3060\u308D\u3046\u304B\u3001\u9867\u5BA2\u306F\u738B\u69D8\u306A\u306E\u3067\u3001\u79C1\u305F\u3061\u306F\u8B1D\u7F6A\u3059\u308B\u3053\u3068\u3057\u304B\u3067\u304D\u306A\u3044"
   - key: DC7
     id: Dear Diary, hari ini aku bertengkar sama teman ku karena kerjaan, tapi akhirnya
       kita damai karena yang salah ternyata senior kita haha
@@ -215,6 +227,13 @@ MonoBehaviour:
       work wasn't good enough, it must be because that old fart kept teasing me but
       I snapped, that old fart really doesn't know himself
     jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u8077\u5834\u3067\u4ED5\u4E8B\u306E\u8A55\u4FA1\u304C\u3042\u3063\u305F\u3093\u3060\u3002\u79C1\u306E\u4ED5\u4E8B\u306F\u5341\u5206\u3067\u306F\u306A\u304B\u3063\u305F\u3063\u3066\u8A00\u308F\u308C\u305F\u3002\u304D\u3063\u3068\u3042\u306E\u304A\u3058\u3044\u3055\u3093\u304C\u79C1\u3092\u304B\u3089\u304B\u3063\u3066\u3044\u305F\u304B\u3089\u3060\u308D\u3046\u3051\u3069\u3001\u79C1\u306F\u6211\u6162\u3067\u304D\u306A\u304B\u3063\u305F\u3002\u3042\u306E\u304A\u3058\u3044\u3055\u3093\u306F\u672C\u5F53\u306B\u81EA\u5206\u3067\u3082\u308F\u304B\u3063\u3066\u306A\u3044\u3093\u3060\u306A\u3002"
+  - key: DS9
+    id: Dear Diary, hari ini di kantor ada evaluasi kerja, katanya sih kerja ku kurang
+      ok, padahal aku sudah berusaha keras, apakah aku masih kurang kerja keras?
+    eng: Dear Diary, today at the office there was a work evaluation, they said my
+      work was not good enough, even though I had tried hard, am I still not working
+      hard enough?
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u30AA\u30D5\u30A3\u30B9\u3067\u4ED5\u4E8B\u306E\u8A55\u4FA1\u304C\u3042\u308A\u307E\u3057\u305F\u3002\u4E00\u751F\u61F8\u547D\u52AA\u529B\u3057\u305F\u306E\u306B\u3001\u4ED5\u4E8B\u306E\u8CEA\u304C\u5341\u5206\u3067\u306A\u3044\u3068\u8A00\u308F\u308C\u307E\u3057\u305F\u3002\u307E\u3060\u52AA\u529B\u304C\u8DB3\u308A\u306A\u3044\u306E\u3067\u3057\u3087\u3046\u304B\uFF1F"
   - key: DC10
     id: Dear Diary, kenapa ya aku merasa kok bekerja disini aku harus memenuhi ekspetasi
       orang kantor?

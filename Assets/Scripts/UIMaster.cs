@@ -52,8 +52,10 @@ public class UIMaster : MonoBehaviour
         diaryText.EmptyText();
         ToggleGirlRoom(false);
         ToggleDiaryBook(false);
-        StartCoroutine(StartGame());
+        
     }
+
+    public void NewGame() { StartCoroutine(StartGame()); }
 
     public void ResetGame()
     {
@@ -62,7 +64,7 @@ public class UIMaster : MonoBehaviour
             mcMask[i].gameObject.SetActive(i == 0);
         }
 
-        currentTurn = 0;
+        currentTurn = GameMaster.Instance.gameTurn;
         ToggleGirlRoom(true);
         ToggleDiaryBook(false);
         GameMaster.Instance.bgm.clip = normalaudio;
@@ -220,12 +222,20 @@ public class UIMaster : MonoBehaviour
             switch (ending)
             {
                 case EndingType.Happy:
+                    for (int i = 0; i < roomTones.Length; i++)
+                    {
+                        roomTones[i].gameObject.SetActive(i == 4);
+                    }
                     cheerfulMask.key = diaryCheerfulKeys[currentTurn];
                     aggresiveMask.gameObject.SetActive(false);
                     mcMask[1].gameObject.SetActive(true);
                     GameMaster.Instance.bgm.clip = happyendaudio;
                     break;
                 case EndingType.Bad:
+                    for (int i = 0; i < roomTones.Length; i++)
+                    {
+                        roomTones[i].gameObject.SetActive(i == 2);
+                    }
                     aggresiveMask.key = diaryAggresiveKeys[currentTurn];
                     cheerfulMask.gameObject.SetActive(false);
                     mcMask[2].gameObject.SetActive(true);
@@ -246,10 +256,18 @@ public class UIMaster : MonoBehaviour
             switch (ending)
             {
                 case EndingType.Happy:
+                    for (int i = 0; i < roomTones.Length; i++)
+                    {
+                        roomTones[i].gameObject.SetActive(i == 4);
+                    }
                     diaryText.key = endingKeys[0];
                     
                     break;
                 case EndingType.Bad:
+                    for (int i = 0; i < roomTones.Length; i++)
+                    {
+                        roomTones[i].gameObject.SetActive(i == 2);
+                    }
                     diaryText.key = endingKeys[1];
                     break;
                 default:
@@ -266,20 +284,39 @@ public class UIMaster : MonoBehaviour
         anykey.gameObject.SetActive(false);
         diaryText.StartWriting();
         yield return new WaitForSeconds(1);
-        yield return new WaitUntil(() => diaryText.doneWriting);
+        while (!diaryText.doneWriting)
+        {
+            if (Keyboard.current.anyKey.wasPressedThisFrame ||
+        Mouse.current.leftButton.wasPressedThisFrame ||
+        Mouse.current.rightButton.wasPressedThisFrame)
+            {
+                diaryText.doneWriting = true;
+            }
+            yield return null;
+        }
         anykey.gameObject.SetActive(true);
         anykey.ApplyText();
-        yield return new WaitUntil(() => Keyboard.current.anyKey.wasPressedThisFrame);
+        yield return new WaitForEndOfFrame();
+        yield return new WaitForSeconds(0.5f);
+        yield return new WaitUntil(() => Keyboard.current.anyKey.wasPressedThisFrame ||
+        Mouse.current.leftButton.wasPressedThisFrame ||
+        Mouse.current.rightButton.wasPressedThisFrame);
         videoPlayer.gameObject.SetActive(true);
         GameMaster.Instance.bgm.Stop();
         if (GameMaster.Instance.GetEndingType() == EndingType.Happy)
         {
+            yield return null;
+            badEndVid.frame = 0;
+            yield return null;
             happyEndVid.Play();
             yield return new WaitForSeconds(2);
             yield return new WaitUntil(() => !happyEndVid.isPlaying);
         }
         else
         {
+            yield return null;
+            badEndVid.frame = 0;
+            yield return null;
             badEndVid.Play();
             yield return new WaitForSeconds(2);
             yield return new WaitUntil(() => !badEndVid.isPlaying);

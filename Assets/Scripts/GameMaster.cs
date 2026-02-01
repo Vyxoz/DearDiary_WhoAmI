@@ -92,11 +92,24 @@ public class GameMaster : MonoBehaviour
 
         gameTurn++;
         UIMaster.instance.anykey.gameObject.SetActive(false);
-        yield return new WaitUntil(() => diaryText.doneWriting);
-
+        yield return new WaitForSeconds(0.5f);
+        while (!diaryText.doneWriting)
+        {
+            if (Keyboard.current.anyKey.wasPressedThisFrame ||
+        Mouse.current.leftButton.wasPressedThisFrame ||
+        Mouse.current.rightButton.wasPressedThisFrame)
+            {
+                diaryText.doneWriting = true;
+            }
+            yield return null;
+        }
         UIMaster.instance.anykey.gameObject.SetActive(true);
         UIMaster.instance.anykey.ApplyText();
-        yield return new WaitUntil(() => Keyboard.current.anyKey.wasPressedThisFrame);
+        yield return new WaitForEndOfFrame();
+        yield return new WaitForSeconds(0.2f);
+        yield return new WaitUntil(() => Keyboard.current.anyKey.wasPressedThisFrame || 
+        Mouse.current.leftButton.wasPressedThisFrame ||
+        Mouse.current.rightButton.wasPressedThisFrame);
 
         if (gameTurn >= reachingEndingTurn)
         {
@@ -135,7 +148,7 @@ public class GameMaster : MonoBehaviour
 
     public int GetCurrentStatus()
     {
-        if (cheerful < 3 && aggresive < 3) return 5;
+        if (cheerful < 3 && aggresive < 3 || cheerful == aggresive) return 5;
 
         if (aggresive > cheerful)
         {
@@ -149,7 +162,7 @@ public class GameMaster : MonoBehaviour
                     return 2;
             }
         }
-        else
+        else if (cheerful > aggresive)
         {
             switch (cheerful)
             {

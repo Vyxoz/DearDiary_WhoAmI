@@ -57,7 +57,8 @@ public class TextDD : MonoBehaviour
         {
             if (i == originalText.Length) break;
             GameMaster.Instance.PlaySFX(sfx);
-            tmproUI.text += originalText[i];
+            if (doneWriting) { tmproUI.text = originalText; yield break; }
+            else tmproUI.text += originalText[i];
             yield return new WaitForSeconds(0.05f);
         }
 
