@@ -1,0 +1,303 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4a10b1ca6b88db48a24c91dde3a5c15, type: 3}
+  m_Name: Dictionary
+  m_EditorClassIdentifier: GGJ2026::DictionaryDD
+  languageDatas:
+  - key: T1
+    id: PENGENALAN
+    eng: INTRODUCTION
+    jp: "\u4E8B\u9805\u7D39\u4ECB"
+  - key: T2
+    id: PERMULAIAN
+    eng: BEGINNING
+    jp: "\u624B\u59CB\u3081\u306B"
+  - key: T3
+    id: TEMAN
+    eng: FRIEND
+    jp: "\u53CB\u9054"
+  - key: T4
+    id: SENIOR
+    eng: SENIOR
+    jp: "\u5148\u8F29"
+  - key: T5
+    id: ATASAN
+    eng: LEADER
+    jp: "\u4E0A\u53F8"
+  - key: T6
+    id: PELANGGAN
+    eng: CUSTOMER
+    jp: "\u304A\u5BA2\u69D8"
+  - key: T7
+    id: KONFLIK
+    eng: CONFLICT
+    jp: " \u885D\u7A81"
+  - key: T8
+    id: LELAH
+    eng: TIRED
+    jp: "\u75B2\u308C"
+  - key: T9
+    id: EVALUASI
+    eng: EVALUATION
+    jp: " \u8A55\u4FA1"
+  - key: T10
+    id: KETAKUTAN
+    eng: PAST FEAR
+    jp: "\u6050\u308C"
+  - key: T11
+    id: PILIHAN
+    eng: CHOICES
+    jp: "\u9078\u629E\u80A2"
+  - key: T12
+    id: AKHIR
+    eng: ENDING
+    jp: "\u7D42\u308F\u308A"
+  - key: DC1
+    id: Dear Diary, hari ini aku masuk kerja pertama kali dan aku memperkenalkan
+      diriku dengan ceria. respons mereka baik dan menyenangkan, akan tetapi aku
+      lihat ada beberapa senior yang biasa saja.
+    eng: Dear Diary, today I came to work for the first time and introduced myself
+      cheerfully. Their response was positive and pleasant, but I noticed some seniors
+      were rather indifferent.
+    jp: "\u65E5\u8A18\u5E33\u3055\u3093\u3001\u4ECA\u65E5\u521D\u3081\u3066\u51FA\u52E4\u3057\u3066\u3001\u5143\u6C17\u306B\u81EA\u5DF1\u7D39\u4ECB\u3092\u3057\u307E\u3057\u305F\u3002\u5468\u308A\u306E\u53CD\u5FDC\u306F\u597D\u610F\u7684\u3067\u6C17\u6301\u3061\u3088\u304B\u3063\u305F\u306E\u3067\u3059\u304C\u3001\u5148\u8F29\u306E\u4E2D\u306B\u306F\u3042\u307E\u308A\u95A2\u5FC3\u304C\u306A\u3044\u4EBA\u3082\u3044\u307E\u3057\u305F\u3002"
+  - key: DA1
+    id: Dear Diary, hari ini aku masuk kerja pertama kali dan aku memperkenalkan
+      diriku dengan santai dan asik, mungkin karena mereka kurang gaul jadi respons
+      mereka sih agak gaenak.
+    eng: Dear Diary, today I went to work for the first time and I introduced myself
+      in a relaxed and fun way, maybe because they are not very sociable so their
+      response was a bit unpleasant.
+    jp: "\u65E5\u8A18\u5E33\u3055\u3093\u3001\u4ECA\u65E5\u306F\u521D\u3081\u3066\u4ED5\u4E8B\u306B\u884C\u3063\u3066\u3001\u30EA\u30E9\u30C3\u30AF\u30B9\u3057\u3066\u697D\u3057\u304F\u81EA\u5DF1\u7D39\u4ECB\u3092\u3057\u305F\u306E\u3067\u3059\u304C\u3001\u3042\u307E\u308A\u793E\u4EA4\u7684\u3067\u306F\u306A\u3044\u306E\u3067\u3001\u53CD\u5FDC\u304C\u5C11\u3057\u4E0D\u6109\u5FEB\u3060\u3063\u305F\u306E\u304B\u3082\u3057\u308C\u307E\u305B\u3093\u3002"
+  - key: DS1
+    id: ' Dear Diary, hari ini aku pergi bekerja untuk pertama kalinya dan aku memperkenalkan
+      diri dengan gugup dan cemas, respons mereka normal saja tetapi sepertinya mereka
+      menertawakanku.'
+    eng: Dear Diary, today I went to work for the first time and I introduced myself
+      nervously and anxiously, their response was normal but it seemed like they
+      were laughing at me.
+    jp: "\u65E5\u8A18\u5E33\u3055\u3093\u3001\u4ECA\u65E5\u79C1\u306F\u521D\u3081\u3066\u4ED5\u4E8B\u306B\u884C\u304D\u3001\u7DCA\u5F35\u3057\u3066\u4E0D\u5B89\u306B\u306A\u308A\u306A\u304C\u3089\u81EA\u5DF1\u7D39\u4ECB\u3092\u3057\u307E\u3057\u305F\u3002\u5F7C\u3089\u306E\u53CD\u5FDC\u306F\u666E\u901A\u3067\u3057\u305F\u304C\u3001\u5F7C\u3089\u306F\u79C1\u3092\u7B11\u3063\u3066\u3044\u308B\u3088\u3046\u3067\u3057\u305F\u3002"
+  - key: DC2
+    id: Dear Diary, hari ini aku diajari cara bekerja oleh seniorku, dia memuji aku
+      katanya aku orangnya cepat belajar
+    eng: Dear Diary, today I was taught how to work by my senior, he praised me and
+      said I am a fast learner.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u5148\u8F29\u306B\u4ED5\u4E8B\u306E\u3084\u308A\u65B9\u3092\u6559\u308F\u308A\u307E\u3057\u305F\u3002\u5148\u8F29\u306F\u79C1\u3092\u8912\u3081\u3066\u3001\u899A\u3048\u308B\u306E\u304C\u65E9\u3044\u3068\u8A00\u3063\u3066\u304F\u308C\u307E\u3057\u305F\u3002"
+  - key: DA2
+    id: Dear Diary, hari ini aku diajari cara bekerja oleh seniorku, cara mengajarnya
+      lemot sekali aku jadi gasabar deh lihat nya
+    eng: Dear Diary, today I was taught how to work by my senior, his teaching method
+      was so slow that I became impatient when I saw it.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u5148\u8F29\u306B\u4ED5\u4E8B\u306E\u3084\u308A\u65B9\u3092\u6559\u308F\u3063\u305F\u3093\u3067\u3059\u304C\u3001\u5148\u8F29\u306E\u6559\u3048\u65B9\u304C\u3068\u3066\u3082\u3086\u3063\u304F\u308A\u3060\u3063\u305F\u306E\u3067\u3001\u898B\u3066\u3044\u3066\u30A4\u30E9\u30A4\u30E9\u3057\u3066\u3057\u307E\u3044\u307E\u3057\u305F\u3002"
+  - key: DS2
+    id: Dear Diary, hari ini aku diajari cara bekerja oleh seniorku, pekerjaannya
+      susah sekali, apakah aku bisa melakukannya
+    eng: Dear Diary, today I was taught how to work by my senior, the work is very
+      difficult, can I do it?
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u5148\u8F29\u306B\u4ED5\u4E8B\u3092\u6559\u3048\u3066\u9802\u304D\u307E\u3057\u305F\u3001\u4ED5\u4E8B\u304C\u3068\u3066\u3082\u96E3\u3057\u3044\u306E\u3067\u3059\u304C\u3001\u3067\u304D\u307E\u3059\u304B\uFF1F"
+  - key: DC3
+    id: Dear Diary, hari ini aku makan siang sama teman kerja ku, dia anaknya asik
+      dan sering bercanda membuat aku nyaman deh main sama dia
+    eng: Dear Diary, today I had lunch with my coworker, he is a cool kid and often
+      jokes around, making me feel comfortable playing with him.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u540C\u50DA\u3068\u4E00\u7DD2\u306B\u30E9\u30F3\u30C1\u3092\u98DF\u3079\u307E\u3057\u305F\u3002\u5F7C\u306F\u30AF\u30FC\u30EB\u306A\u5B50\u3067\u3001\u3088\u304F\u5197\u8AC7\u3092\u8A00\u3046\u306E\u3067\u3001\u4E00\u7DD2\u306B\u904A\u3093\u3067\u3044\u3066\u5FC3\u5730\u3088\u304F\u611F\u3058\u307E\u3059\u3002"
+  - key: DA3
+    id: Dear Diary, hari ini aku makan siang sama teman kerja ku, dia anaknya sok
+      sik dan bercandanya garing bikin jengkel aja tuh anak
+    eng: Dear Diary, today I had lunch with my coworker, he is a very nice kid and
+      his jokes are boring and annoying.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u540C\u50DA\u3068\u4E00\u7DD2\u306B\u663C\u98DF\u3092\u98DF\u3079\u307E\u3057\u305F\u3002\u5F7C\u306F\u3068\u3066\u3082\u3044\u3044\u5B50\u306A\u306E\u3067\u3059\u304C\u3001\u5F7C\u306E\u30B8\u30E7\u30FC\u30AF\u306F\u9000\u5C48\u3067\u3046\u3063\u3068\u3046\u3057\u3044\u3067\u3059\u3002"
+  - key: DS3
+    id: Dear Diary, hari ini aku makan siang sama teman kerja ku, orangnya sih baik
+      cuman karena aku gugup jadi aku gabisa bicara banyak
+    eng: Dear Diary, today I had lunch with my coworker, he was a nice person but
+      because I was nervous I couldn't talk much.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u540C\u50DA\u3068\u4E00\u7DD2\u306B\u30E9\u30F3\u30C1\u3092\u98DF\u3079\u307E\u3057\u305F\u3002\u5F7C\u306F\u3044\u3044\u4EBA\u3060\u3063\u305F\u306E\u3067\u3059\u304C\u3001\u7DCA\u5F35\u3057\u3066\u3044\u305F\u306E\u3067\u3042\u307E\u308A\u8A71\u305B\u307E\u305B\u3093\u3067\u3057\u305F\u3002"
+  - key: DC4
+    id: Dear Diary, hari ini senior aku marahin aku karena hal gajelas, yah aku minta
+      maaf aja ya namanya juga senior
+    eng: Dear Diary, today my senior got angry at me for something unclear, well
+      I apologize, you know, that's what a senior is.
+    jp: " \u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u5148\u8F29\u304C\u610F\u5473\u4E0D\u660E\u306A\u3053\u3068\u3067\u79C1\u306B\u6012\u3063\u3066\u3044\u307E\u3057\u305F\u3002\u7533\u3057\u8A33\u3042\u308A\u307E\u305B\u3093\u3002\u5148\u8F29\u3068\u3044\u3046\u306E\u306F\u305D\u3046\u3044\u3046\u3082\u306E\u3067\u3059\u304B\u3089\u3002"
+  - key: DA4
+    id: Dear Diary, hari ini senior aku marahin aku karena hal gajelas, enak aja
+      marah2 ke aku emang siapa dia
+    eng: Dear Diary, today my senior got angry at me for something that is not clear,
+      it's okay to get angry at me, who is he?
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u5148\u8F29\u304C\u610F\u5473\u4E0D\u660E\u306A\u3053\u3068\u3067\u79C1\u306B\u5BFE\u3057\u3066\u6012\u3063\u3066\u305F\u3093\u3060\u3051\u3069\u3001\u6012\u3063\u3066\u3082\u3044\u3044\u306E\u3088\u3001\u4F55\u69D8\u3064\u3082\u308A\uFF1F"
+  - key: DS4
+    id: Dear Diary, hari ini senior aku marahin aku karena hal gajelas, aku cuman
+      bisa minta maaf, takut deh rasanya dimarahin sama senior
+    eng: Dear Diary, today my senior got angry at me for something unclear, I can
+      only apologize, I'm scared of being scolded by my senior
+    jp: "\u65E5\u8A18\u5E33\u3055\u3093\u3001\u4ECA\u65E5\u306F\u5148\u8F29\u304C\u610F\u5473\u4E0D\u660E\u306A\u3053\u3068\u3067\u6012\u3063\u3066\u3057\u307E\u3044\u307E\u3057\u305F\u3002\u8B1D\u308B\u3053\u3068\u3057\u304B\u3067\u304D\u307E\u305B\u3093\u3002\u5148\u8F29\u306B\u53F1\u3089\u308C\u308B\u306E\u304C\u6016\u3044\u3067\u3059\u3002"
+  - key: DC5
+    id: Dear Diary, hari ini atasan aku godain aku, yah mungkin cuman bercanda kali
+      ya aku godain balik hehe
+    eng: Dear Diary, today my boss teased me, well maybe it was just a joke, so I
+      teased him back hehe
+    jp: "\u65E5\u8A18\u5E33\u3055\u3093\u3001\u4ECA\u65E5\u306F\u4E0A\u53F8\u306B\u304B\u3089\u304B\u308F\u308C\u305F\u3093\u3060\u3051\u3069\u3001\u5197\u8AC7\u3060\u3063\u305F\u304B\u3082\u3057\u308C\u306A\u3044\u304B\u3089\u3001\u79C1\u3082\u304B\u3089\u304B\u3063\u3066\u8FD4\u3057\u305F\u3088\uFF08\u7B11\uFF09"
+  - key: DA5
+    id: Dear Diary, hari ini atasan aku godain aku, dasar tua bangka gatau umur kali
+      dia udah bau tanah juga
+    eng: Dear Diary, today my boss teased me, that old fart who doesn't know his
+      age probably already smells of earth too
+    jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u4E0A\u53F8\u306B\u304B\u3089\u304B\u308F\u308C\u305F\u3002\u81EA\u5206\u306E\u5E74\u9F62\u3082\u77E5\u3089\u306A\u3044\u3042\u306E\u8001\u4EBA\u306F\u3001\u3082\u3046\u571F\u306E\u5302\u3044\u304C\u3059\u308B\u3093\u3060\u308D\u3046\u306A"
+  - key: DC6
+    id: Dear Diary, hari ini aku bertemu sama pelanggan yang nyebelin, lucu deh rasanya
+      kalua lihat orang yang songong gitu haha
+    eng: Dear Diary, today I met an annoying customer, it's funny to see someone
+      who is arrogant like that haha
+    jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u8FF7\u60D1\u306A\u5BA2\u306B\u51FA\u4F1A\u3063\u305F\u3002\u3042\u3093\u306A\u306B\u50B2\u6162\u306A\u4EBA\u3092\u898B\u308B\u3068\u7B11\u3063\u3066\u3057\u307E\u3046\u3088\uFF08\u7B11\uFF09"
+  - key: DA6
+    id: Dear Diary, hari ini aku bertemu sama pelanggan yang nyebelin, yah aku marahin
+      balik lah, songong amat jadi pelanggan doang juga
+    eng: Dear Diary, today I met an annoying customer, well I got angry back, he's
+      so arrogant, just being a customer.
+    jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u8FF7\u60D1\u306A\u5BA2\u306B\u51FA\u4F1A\u3063\u305F\u3002\u5F7C\u306F\u305F\u3060\u306E\u5BA2\u306A\u306E\u306B\u3001\u3068\u3066\u3082\u50B2\u6162\u306A\u306E\u3067\u3001\u79C1\u3082\u6012\u308A\u8FD4\u3057\u305F\u3002"
+  - key: DC7
+    id: Dear Diary, hari ini aku bertengkar sama teman ku karena kerjaan, tapi akhirnya
+      kita damai karena yang salah ternyata senior kita haha
+    eng: Dear Diary, today I had a fight with my friend because of work, but in the
+      end we made peace because it turned out to be our senior who was wrong haha
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u4ED5\u4E8B\u306E\u305B\u3044\u3067\u53CB\u9054\u3068\u55A7\u5629\u3057\u305F\u3093\u3060\u3051\u3069\u3001\u7D50\u5C40\u4EF2\u76F4\u308A\u3057\u305F\u3088\u3002\u5148\u8F29\u304C\u9593\u9055\u3063\u3066\u305F\u304B\u3089\u7B11"
+  - key: DS7
+    id: Dear Diary, hari ini aku bertengkar sama teman ku karena kerjaan, kenapa
+      sih kok aku yang disalahin kan ternyata yang salah bukan aku tapi senior
+    eng: Dear Diary, today I had a fight with my friend because of work, why am I
+      the one being blamed? It turns out that the one at fault is not me but my senior.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u4ED5\u4E8B\u306E\u305B\u3044\u3067\u53CB\u9054\u3068\u55A7\u5629\u3057\u305F\u3093\u3060\u3051\u3069\u3001\u306A\u3093\u3067\u79C1\u304C\u8CAC\u3081\u3089\u308C\u308B\u306E\uFF1F\u5B9F\u306F\u60AA\u3044\u306E\u306F\u79C1\u3058\u3083\u306A\u304F\u3066\u5148\u8F29\u3060\u3063\u305F\u306E\u3088\u3002"
+  - key: DA7
+    id: Dear Diary, hari ini aku bertengkar sama teman ku karena kerjaan, mau aku
+      hajar aja deh tuh orang main nuduh aja orang yang salah senior kok
+    eng: Dear Diary, today I had a fight with my friend because of work, I want to
+      beat up that person who always accuses the wrong person, senior.
+    jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u4ED5\u4E8B\u306E\u305B\u3044\u3067\u53CB\u9054\u3068\u55A7\u5629\u3057\u305F\u3001\u3044\u3064\u3082\u9593\u9055\u3063\u305F\u4EBA\u3092\u8CAC\u3081\u308B\u5148\u8F29\u3092\u6BB4\u308A\u305F\u3044\u3002"
+  - key: DC8
+    id: Dear Diary, hari ini lembur, capek banget deh rasanya, tapi gapapa nanti
+      juga gajinya mantap
+    eng: Dear Diary, I'm working overtime today, I feel really tired, but it's okay,
+      the salary will be good later.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u6B8B\u696D\u3057\u3066\u3044\u307E\u3059\u3002\u3068\u3066\u3082\u75B2\u308C\u3066\u3044\u307E\u3059\u304C\u3001\u5927\u4E08\u592B\u3067\u3059\u3002\u5F8C\u3067\u7D66\u6599\u306F\u826F\u3044\u3082\u306E\u306B\u306A\u308A\u307E\u3059\u3002"
+  - key: DA8
+    id: Dear Diary, hari ini lembur, males deh rasanya serasa di manfaatin gini kerja
+      apaan juga gajelas
+    eng: Dear Diary, I'm working overtime today, I feel lazy, I feel like I'm being
+      taken advantage of, and it's not clear what kind of work I'm doing.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u6B8B\u696D\u3057\u3066\u3001\u6020\u3051\u3066\u3044\u308B\u3088\u3046\u306A\u6C17\u5206\u3060\u3057\u3001\u5229\u7528\u3055\u308C\u3066\u3044\u308B\u3088\u3046\u306A\u6C17\u5206\u3060\u3057\u3001\u4F55\u306E\u4ED5\u4E8B\u3092\u3057\u3066\u3044\u308B\u306E\u304B\u3088\u304F\u5206\u304B\u3089\u306A\u3044\u3002"
+  - key: DS8
+    id: Dear Diary, hari ini lembur, aduh capek banget rasanya mana ga ada yang bantuin
+      lagi
+    eng: Dear Diary, I'm working overtime today, I feel so tired and there's no one
+      to help me anymore.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u6B8B\u696D\u3057\u3066\u3044\u308B\u3093\u3060\u3051\u3069\u3001\u3059\u3054\u304F\u75B2\u308C\u3066\u308B\u3057\u3001\u3082\u3046\u8AB0\u3082\u52A9\u3051\u3066\u304F\u308C\u306A\u3044\u306E\u3002"
+  - key: DC9
+    id: Dear Diary, hari ini di kantor ada evaluasi kerja, katanya sih kerja ku kurang
+      ok, apakah mungkin ini karena boss ku godain aku tapi ga aku anggep serius?
+      hmm
+    eng: Dear Diary, today at the office there was a work evaluation, they said my
+      work wasn't good enough, is it possible that this is because my boss teased
+      me but I didn't take it seriously? Hmm
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u306F\u8077\u5834\u3067\u52E4\u52D9\u8A55\u4FA1\u304C\u3042\u3063\u305F\u3093\u3060\u3051\u3069\u3001\u79C1\u306E\u4ED5\u4E8B\u3076\u308A\u306F\u5341\u5206\u3058\u3083\u306A\u3044\u3063\u3066\u8A00\u308F\u308C\u305F\u306E\u3002\u3082\u3057\u304B\u3057\u3066\u4E0A\u53F8\u306B\u304B\u3089\u304B\u308F\u308C\u305F\u3051\u3069\u3001\u79C1\u304C\u771F\u9762\u76EE\u306B\u53D7\u3051\u53D6\u3089\u306A\u304B\u3063\u305F\u304B\u3089\u304B\u306A\uFF1F\u3046\u30FC\u3093"
+  - key: DA9
+    id: Dear Diary, hari ini di kantor ada evaluasi kerja, katanya sih kerja ku kurang
+      ok, pasti ini gara-gara itu tua bangka godain aku mulu tapi aku sentak, emang
+      dasar tua bangka kaga tau diri
+    eng: Dear Diary, today at the office there was a work evaluation, they said my
+      work wasn't good enough, it must be because that old fart kept teasing me but
+      I snapped, that old fart really doesn't know himself
+    jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u8077\u5834\u3067\u4ED5\u4E8B\u306E\u8A55\u4FA1\u304C\u3042\u3063\u305F\u3093\u3060\u3002\u79C1\u306E\u4ED5\u4E8B\u306F\u5341\u5206\u3067\u306F\u306A\u304B\u3063\u305F\u3063\u3066\u8A00\u308F\u308C\u305F\u3002\u304D\u3063\u3068\u3042\u306E\u304A\u3058\u3044\u3055\u3093\u304C\u79C1\u3092\u304B\u3089\u304B\u3063\u3066\u3044\u305F\u304B\u3089\u3060\u308D\u3046\u3051\u3069\u3001\u79C1\u306F\u6211\u6162\u3067\u304D\u306A\u304B\u3063\u305F\u3002\u3042\u306E\u304A\u3058\u3044\u3055\u3093\u306F\u672C\u5F53\u306B\u81EA\u5206\u3067\u3082\u308F\u304B\u3063\u3066\u306A\u3044\u3093\u3060\u306A\u3002"
+  - key: DC10
+    id: Dear Diary, kenapa ya aku merasa kok bekerja disini aku harus memenuhi ekspetasi
+      orang kantor?
+    eng: Dear Diary, why do I feel like I have to meet the expectations of the office
+      people when I work here?
+    jp: "\u65E5\u8A18\u3088\u3001\u79C1\u304C\u3053\u3053\u3067\u50CD\u3044\u3066\u3044\u308B\u3068\u304D\u3001\u30AA\u30D5\u30A3\u30B9\u306E\u4EBA\u3005\u306E\u671F\u5F85\u306B\u5FDC\u3048\u306A\u3051\u308C\u3070\u306A\u3089\u306A\u3044\u3068\u611F\u3058\u308B\u306E\u306F\u306A\u305C\u3067\u3057\u3087\u3046\u304B\uFF1F"
+  - key: DA10
+    id: Dear Diary, males deh rasanya aku kerja disini, orang-orangnya pada gajelas,
+      males mau ngapa-ngapain
+    eng: Dear Diary, I really don't feel like working here, the people are all unclear,
+      I can't be bothered to do anything.
+    jp: "\u65E5\u8A18\u3088\u3001\u79C1\u306F\u672C\u5F53\u306B\u3053\u3053\u3067\u50CD\u304F\u6C17\u304C\u3057\u307E\u305B\u3093\u3001\u4EBA\u3005\u306F\u7686\u4E0D\u660E\u77AD\u3067\u3001\u79C1\u306F\u4F55\u3092\u3059\u308B\u6C17\u3082\u3042\u308A\u307E\u305B\u3093\u3002"
+  - key: DS10
+    id: Dear Diary, sepertinya semua orang di kantor membenciku deh, terus apa yang
+      harus aku lakukan?
+    eng: Dear Diary, it seems like everyone in the office hates me, so what should
+      I do?
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u30AA\u30D5\u30A3\u30B9\u306E\u307F\u3093\u306A\u304C\u79C1\u306E\u3053\u3068\u3092\u5ACC\u3063\u3066\u3044\u308B\u3088\u3046\u306A\u6C17\u304C\u3059\u308B\u306E\u3067\u3059\u304C\u3001\u3069\u3046\u3059\u308C\u3070\u3044\u3044\u3067\u3057\u3087\u3046\u304B\uFF1F"
+  - key: DC11
+    id: Dear Diary, hari ini aku memutuskan bahwa aku akan menjadi seorang yang bebas
+      tanpa harus memenuhi ekspetasi orang lain, terutama orang-orang yang memanfaatkan
+      kedudukannya
+    eng: Dear Diary, today I decided that I will be a free person without having
+      to fulfill other people's expectations, especially those who take advantage
+      of their position.
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u79C1\u306F\u3001\u4ED6\u4EBA\u306E\u3001\u7279\u306B\u81EA\u5206\u306E\u7ACB\u5834\u3092\u5229\u7528\u3057\u3066\u3044\u308B\u4EBA\u305F\u3061\u306E\u671F\u5F85\u306B\u5FDC\u3048\u308B\u5FC5\u8981\u306E\u306A\u3044\u3001\u81EA\u7531\u306A\u4EBA\u9593\u306B\u306A\u308D\u3046\u3068\u6C7A\u5FC3\u3057\u305F\u3002"
+  - key: ED2
+    id: Dear Diary, selamat tinggal untuk semuanya, selamat tinggal untuk kalian
+      yang ga pernah mau mengerti aku
+    eng: Dear Diary, goodbye to everyone, goodbye to those of you who never want
+      to understand me
+    jp: "\u65E5\u8A18\u3088\u3001\u307F\u3093\u306A\u306B\u3055\u3088\u306A\u3089\u3001\u79C1\u3092\u7406\u89E3\u3057\u3088\u3046\u3068\u3057\u306A\u3044\u4EBA\u305F\u3061\u306B\u3055\u3088\u306A\u3089"
+  - key: ED1
+    id: Dear Diary, hari ini aku resign dari perusahaan ini, bebas rasanya bisa keluar
+      dari perusahaan toxic ini, pasti kehidupanku selanjutnya akan lebih baik, do
+      your best ME!
+    eng: Dear Diary, today I resign from this company, it feels free to leave this
+      toxic company, my next life will definitely be better, do your best ME!
+    jp: "\u65E5\u8A18\u3055\u3093\u3001\u4ECA\u65E5\u79C1\u306F\u3053\u306E\u4F1A\u793E\u3092\u8F9E\u3081\u307E\u3059\u3001\u3053\u306E\u6709\u5BB3\u306A\u4F1A\u793E\u3092\u96E2\u308C\u308B\u306E\u306F\u6C17\u697D\u306A\u3053\u3068\u3067\u3059\u3001\u79C1\u306E\u6765\u4E16\u306F\u9593\u9055\u3044\u306A\u304F\u826F\u304F\u306A\u308A\u307E\u3059\u3001\u9811\u5F35\u3063\u3066\u304F\u3060\u3055\u3044\uFF01"
+  - key: DA11
+    id: Dear Diary, hari ini aku memutuskan persetan dengan semua nya, Lelah aku
+      menghadapi orang-orang yang gajelas
+    eng: Dear Diary, today I decided to fuck it all, I'm tired of dealing with people
+      who are unclear
+    jp: "\u65E5\u8A18\u3088\u3001\u4ECA\u65E5\u306F\u3082\u3046\u5168\u90E8\u3084\u3081\u308B\u3053\u3068\u306B\u3057\u305F\u3002\u306F\u3063\u304D\u308A\u3057\u306A\u3044\u4EBA\u305F\u3061\u3068\u4ED8\u304D\u5408\u3046\u306E\u306F\u3082\u3046\u3046\u3093\u3056\u308A\u3060"
+  - key: any key
+    id: TEKAN KEY APA SAJA
+    eng: PRESS ANY KEY
+    jp: "\u30DC\u30BF\u30F3\u3092\u62BC\u3057\u3066"
+  - key: play again
+    id: MAIN LAGI DARI AWAL ?
+    eng: PLAY AGAIN FROM BEGINNING ?
+    jp: "\u6700\u521D\u304B\u3089\u59CB\u307E\u308B\uFF1F"
+  - key: yes
+    id: YA
+    eng: YES
+    jp: "\u306F\u3044"
+  - key: no
+    id: TIDAK
+    eng: NO
+    jp: "\u3044\u3044\u3048"
+  - key: pro1
+    id: 'Sejak kecil, aku terbiasa menyesuaikan diri dengan lingkungan. Takut berbeda,
+      takut dikucilkan. '
+    eng: Since childhood, I've been used to adapting to my surroundings. Afraid of
+      being different, afraid of being ostracized.
+    jp: "\u5B50\u4F9B\u306E\u9803\u304B\u3089\u3001\u79C1\u306F\u5468\u56F2\u306B\u9069\u5FDC\u3059\u308B\u3053\u3068\u306B\u6163\u308C\u3066\u3044\u307E\u3057\u305F\u3002
+      \u4EBA\u3068\u9055\u3046\u3053\u3068\u304C\u6016\u304F\u3001\u4EF2\u9593\u5916\u308C\u306B\u3055\u308C\u308B\u3053\u3068\u304C\u6016\u304B\u3063\u305F\u306E\u3067\u3059\u3002"
+  - key: pro2
+    id: "Kebiasaan itu terbawa hingga aku dewasa.  Memakai \u201Ctopeng\u201D agar
+      diterima. "
+    eng: This habit carried over into adulthood. Wearing a "mask" to fit in.
+    jp: "\u3053\u306E\u7FD2\u6163\u306F\u5927\u4EBA\u306B\u306A\u3063\u3066\u3082\u5F15\u304D\u7D99\u304C\u308C\u307E\u3057\u305F\u3002
+      \u5468\u56F2\u306B\u5408\u308F\u305B\u308B\u305F\u3081\u306B\u300C\u4EEE\u9762\u300D\u3092\u304B\u3076\u308B\u306E\u3067\u3059\u3002"
+  - key: pro3
+    id: Aku berdiri di depan kantor baruku. Apakah aku akan terus begini?
+    eng: I'm standing in front of my new office. Will I continue like this?
+    jp: "\u65B0\u3057\u3044\u30AA\u30D5\u30A3\u30B9\u306E\u524D\u306B\u7ACB\u3063\u3066\u3044\u307E\u3059\u3002\u3053\u306E\u307E\u307E\u7D9A\u3051\u3066\u3044\u304F\u306E\u3067\u3057\u3087\u3046\u304B\uFF1F"
+  - key: 
+    id: 
+    eng: 
+    jp: 
+  - key: 
+    id: 
+    eng: 
+    jp: 
